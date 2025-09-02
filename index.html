@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Contactos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container my-5">
+        <header class="text-center mb-5">
+            <h1 class="display-4 text-primary">Registro de Contactos</h1>
+            <p class="lead">Gestione sus contactos de forma fácil y rápida</p>
+        </header>
+
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-header bg-primary text-white">
+                        <h3 class="card-title mb-0">Agregar Nuevo Contacto</h3>
+                    </div>
+                    <div class="card-body">
+                        <form id="contactForm">
+    <div class="mb-3">
+        <label for="Nombre" class="form-label">Nombre</label>
+        <input type="text" class="form-control" id="Nombre" required>
+    </div>
+    <div class="mb-3">
+        <label for="Apellido" class="form-label">Apellido</label>
+        <input type="text" class="form-control" id="Apellido" required>
+    </div>
+    <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input type="email" class="form-control" id="email" required>
+    </div>
+    <div class="mb-3 row">
+        <div class="col">
+            <label for="countryCode" class="form-label">País</label>
+            <select class="form-select" id="countryCode" required>
+                <option value="+54">Argentina (+54)</option>
+                <option value="+34">España (+34)</option>
+                <option value="+1">EEUU (+1)</option>
+            </select>
+        </div>
+        <div class="col">
+            <label for="cityCode" class="form-label">Ciudad</label>
+            <input type="text" class="form-control" id="cityCode" required>
+        </div>
+        <div class="col">
+            <label for="phone" class="form-label">Teléfono</label>
+            <input type="text" class="form-control" id="phone" required>
+        </div>
+    </div>
+    <button type="submit" class="btn btn-primary">Agregar</button>
+</form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card shadow">
+                    <div class="card-header bg-success text-white">
+                        <h3 class="card-title mb-0">Lista de Contactos</h3>
+                    </div>
+                    <div class="card-body">
+                        <div id="contactsTableContainer">
+                            <div class="table-responsive">
+                                <table class="table table-striped table-hover">
+                                    <thead>
+                                        <tr>
+                                            <th>Nombre</th>
+                                            <th>Apellido</th>   
+                                            <th>Email</th>
+                                            <th>Teléfono</th>
+                                            <th>Acciones</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="contactsTableBody">
+                                        <!-- Los contactos se insertarán aquí dinámicamente -->
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div id="noContactsMessage" class="text-center py-4">
+                                <p class="text-muted">No hay contactos registrados. Agregue su primer contacto.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">Sistema de Registro de Contactos &copy; 2023</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="action.js"></script>
+</body>
+</html>
